@@ -4,16 +4,16 @@
     "url": "https://anduintransact.com",
     "icon": "https://icons.duckduckgo.com/ip3/anduintransact.com.ico",
     "slug": "website",
-    "status": "down",
+    "status": "up",
     "uptime": "99.96%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "96.22%",
-    "uptimeMonth": "99.13%",
-    "uptimeYear": "99.90%",
+    "uptimeDay": "99.11%",
+    "uptimeWeek": "96.09%",
+    "uptimeMonth": "99.10%",
+    "uptimeYear": "99.89%",
     "time": 210,
-    "timeDay": 130,
-    "timeWeek": 161,
-    "timeMonth": 189,
+    "timeDay": 131,
+    "timeWeek": 159,
+    "timeMonth": 188,
     "timeYear": 200,
     "dailyMinutesDown": {
       "2025-12-22": 18,
@@ -22,7 +22,7 @@
       "2026-03-18": 67,
       "2026-09-22": 18,
       "2026-12-10": 381,
-      "2026-12-13": 0
+      "2026-12-13": 13
     }
   },
   {
@@ -52,16 +52,16 @@
     "url": "https://anduintransact.com/contact",
     "icon": "https://icons.duckduckgo.com/ip3/anduintransact.com.ico",
     "slug": "contact-page",
-    "status": "down",
+    "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "96.22%",
-    "uptimeMonth": "99.13%",
+    "uptimeDay": "99.12%",
+    "uptimeWeek": "96.10%",
+    "uptimeMonth": "99.10%",
     "uptimeYear": "99.91%",
     "time": 189,
-    "timeDay": 133,
-    "timeWeek": 154,
-    "timeMonth": 188,
+    "timeDay": 112,
+    "timeWeek": 147,
+    "timeMonth": 184,
     "timeYear": 204,
     "dailyMinutesDown": {
       "2025-12-22": 18,
@@ -69,7 +69,7 @@
       "2025-12-25": 27,
       "2026-09-22": 18,
       "2026-12-10": 381,
-      "2026-12-13": 0
+      "2026-12-13": 13
     }
   },
   {
