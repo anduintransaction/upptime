@@ -1,7 +1,7 @@
 url: $BOARDCONSENT
-status: up
-code: 200
-responseTime: 464
-lastUpdated: 2026-12-16T23:03:40.095Z
+status: down
+code: 0
+responseTime: 0
+lastUpdated: 2026-12-17T03:52:41.505Z
 startTime: 2023-09-22T09:34:52.471Z
 generator: Upptime <https://github.com/upptime/upptime>
