@@ -7,19 +7,19 @@ sites:
   - name: Website
     url: https://anduintransact.com
     assignees:
-      - victole-sec
+      - victorle-sec
   - name: Support page
     url: https://support.anduintransact.com/
     assignees:
-      - victole-sec
+      - victorle-sec
   - name: Contact page
     url: https://anduintransact.com/contact
     assignees:
-      - victole-sec
+      - victorle-sec
   - name: Authentication system
     url: "https://id.anduin.app/#/login"  
     assignees:
-      - victole-sec
+      - victorle-sec
   - name: FundSub product status
     url: "https://fundsub.anduin.app/api/v3/standalone-app"
     method: POST
@@ -27,7 +27,7 @@ sites:
       - "Content-Type: application/json"
     body: '{}'
     assignees:
-      - victole-sec
+      - victorle-sec
   - name: Dataroom product status
     url: "https://dataroom.anduin.app/api/v3/standalone-app"
     method: POST
@@ -35,7 +35,7 @@ sites:
       - "Content-Type: application/json"
     body: '{}'
     assignees:
-      - victole-sec
+      - victorle-sec
   - name: eSign product status
     url: "https://sign.anduin.app/api/v3/standalone-app"
     method: POST
@@ -44,13 +44,13 @@ sites:
     body: '{}'
     assignees:
       - msongd
-      - victole-sec
+      - victorle-sec
   - name: RESTful API status
     url: https://api.anduin.app/api/v1/fundsub/
     expectedStatusCodes:
       - 401
     assignees:
-      - victole-sec
+      - victorle-sec
       
   - name: GraphQL API status
     url: https://api.anduin.app/graphql
@@ -60,7 +60,7 @@ sites:
     expectedStatusCodes:
       - 401
     assignees:
-      - victole-sec
+      - victorle-sec
 
   - name: Gondor Public
     url: "https://deals.anduintransact.com/api/v3/standalone-app"
@@ -82,9 +82,6 @@ sites:
     headers:
       - "Content-Type: application/json"
     body: '{}'
-
-  - name: Board Consent
-    url: $BOARDCONSENT
 
   - name: FundSub website
     url: "https://www.fundsub.io"
