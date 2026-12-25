@@ -69,18 +69,20 @@
     "url": "https://id.anduin.app/#/login",
     "icon": "https://icons.duckduckgo.com/ip3/id.anduin.app.ico",
     "slug": "authentication-system",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 260,
-    "timeDay": 279,
-    "timeWeek": 246,
-    "timeMonth": 208,
+    "timeDay": 165,
+    "timeWeek": 221,
+    "timeMonth": 203,
     "timeYear": 243,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-25": 0
+    }
   },
   {
     "name": "FundSub product status",
