@@ -1,7 +1,7 @@
 url: https://id.anduin.app/#/login
-status: down
-code: 503
-responseTime: 50
-lastUpdated: 2026-12-25T02:59:03.735Z
+status: up
+code: 200
+responseTime: 159
+lastUpdated: 2026-12-25T04:46:15.656Z
 startTime: 2023-09-06T10:49:46.169Z
 generator: Upptime <https://github.com/upptime/upptime>
